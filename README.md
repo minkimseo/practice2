@@ -23,3 +23,71 @@
 ### 📍 현재 위치 확인
 ```bash
 pwd
+현재 디렉토리 경로 출력
+
+📍 디렉토리 이동 & 목록 확인
+bash
+코드 복사
+cd [directory]
+ls [options]
+cd : 디렉토리 이동
+
+ls : 파일/디렉토리 목록 확인
+
+Arguments
+
+/ : 루트
+
+. : 현재 디렉토리
+
+.. : 상위 디렉토리
+
+~ : 홈 디렉토리
+
+/dir : 절대 경로
+
+./dir : 상대 경로
+
+Options
+
+-l : 상세 정보 표시
+
+-lh : 사람이 읽기 쉬운 단위 표시
+
+📍 화면 정리
+bash
+코드 복사
+clear
+📍 파일 & 디렉토리 조작
+bash
+코드 복사
+cp source target
+mv source target
+rm file
+mkdir dirname
+cp : 복사
+
+mv : 이동/이름 변경
+
+rm : 삭제 (주의! 영구 삭제)
+
+mkdir : 새 디렉토리 생성
+
+📍 와일드카드
+* : 모든 문자열 매칭
+
+? : 한 글자 매칭
+
+📍 도움말
+bash
+코드 복사
+help command
+man command
+help : 간단 설명
+
+man : 매뉴얼 페이지
+
+📍 터미널 종료
+bash
+코드 복사
+exit
